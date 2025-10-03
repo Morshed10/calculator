@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <title>Neomorphic Calculator</title>
+</head>
+<body>
+
+  <!-- Dark/Light Mode Toggle Button -->
+  <button id="modeToggle" class="mode-toggle">Dark Mode</button>
+
+  <div class="calculator-container">
+    <div class="calculator-body">
+      <input type="text" class="display" id="result" value="" disabled placeholder="0">
+
+      <div class="buttons-grid">
+        <button class="btn clear-btn">AC</button>
+        <button class="btn operator-btn">+/-</button>
+        <button class="btn operator-btn">%</button>
+        <button class="btn operator-btn primary-op">/</button>
+
+        <button class="btn number-btn">7</button>
+        <button class="btn number-btn">8</button>
+        <button class="btn number-btn">9</button>
+        <button class="btn operator-btn primary-op">*</button>
+
+        <button class="btn number-btn">4</button>
+        <button class="btn number-btn">5</button>
+        <button class="btn number-btn">6</button>
+        <button class="btn operator-btn primary-op">-</button>
+
+        <button class="btn number-btn">1</button>
+        <button class="btn number-btn">2</button>
+        <button class="btn number-btn">3</button>
+        <button class="btn operator-btn primary-op">+</button>
+
+        <button class="btn number-btn zero-btn">0</button>
+        <button class="btn number-btn dot-btn">.</button>
+        <button class="btn equal-btn primary-op">=</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
